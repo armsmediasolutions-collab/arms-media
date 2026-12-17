@@ -19,7 +19,7 @@ if(root.classList.contains('splash')){
 
 /* phone menu: hero-style picture capsules beside each link, and a moving strip of films */
 (function(){var nav=d.getElementById('nav');if(!nav||matchMedia('(min-width:1001px)').matches)return;
- var pics={'work':'nile-aerial','industries':'mks','services':'ward','about':'yatfkron','contact':'share'};
+ var pics={'work':'nile-aerial','industries':'mks','services':'pud-lagoon','about':'yatfkron','contact':'share'};
  [].slice.call(nav.children).forEach(function(el,i){var a=el.matches('a')?el:el.querySelector('.navddb');if(!a||a.classList.contains('btn'))return;
   var k=a.textContent.trim().toLowerCase();if(!pics[k])return;var t=d.createElement('i');t.className='mthumb';t.setAttribute('aria-hidden','true');
   t.style.backgroundImage='url('+base+'assets/cv/'+pics[k]+'-800.webp)';a.insertBefore(t,a.firstChild);el.style.setProperty('--i',i)});
@@ -123,7 +123,7 @@ if(hero){var stage=d.createElement('div');stage.className='fxstage';
  say.innerHTML='<div class="wrap"><span class="eyebrow">Who we are</span><p>A production house run by a film director. <span class="rg">The idea we pitch is the one that ends up on screen,</span> from the first frame to the final cut.</p></div>';
  hero.parentNode.insertBefore(say,hero.nextSibling);
  var sp=say.querySelector('p');(function wrapL(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=d.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p))f.appendChild(d.createTextNode(p));else{var s=d.createElement('span');s.className='fxl';s.textContent=p;f.appendChild(s)}});n.replaceChild(f,c)}else if(c.nodeType===1)wrapL(c)})})(sp);
- var covers=['nile-aerial','cib-2','ward','efin','mks','amazon','barcode','share'];
+ var covers=['nile-aerial','cib-2','pud-lagoon','efin','mks','amazon','barcode','share'];
  var pos=desk?[[2,4,24,30],[30,2,40,17],[74,4,24,30],[2,37,24,26],[74,37,24,26],[2,67,24,30],[30,81,40,17],[74,67,24,30]]
   :[[4,11,44,18],[52,11,44,18],[4,71,28,17],[36,71,28,17],[68,71,28,17]];
  var wall=d.createElement('div');wall.className='fxwall';wall.setAttribute('aria-hidden','true');
