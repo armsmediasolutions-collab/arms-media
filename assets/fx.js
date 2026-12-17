@@ -195,7 +195,7 @@ $$('.xgrid .xcard').forEach(function(c){var img=c.querySelector('img');var wide=
 /* ===== horizontal reel after the projects ===== */
 var work=d.querySelector('.xwork');
 if(work){var reel=d.createElement('section');reel.className='fxreel';reel.setAttribute('aria-label','Film stills');
- var items=[['nile-night','Nile View','nile-view'],['ward','Ward &amp; Rehan','ward-rehan'],['jeep','Jeep Market','jeep-market'],['yatfkron','Yatfkron','yatfkron'],['cib-2','CIB','cib'],['elwagh','El Wagh El Akhar','el-wagh-el-akhar'],['amazon','Amazon','amazon'],['khatahmar','Khat Ahmar','khat-ahmar'],['drp9-cover','DRP9','drp9'],['htv','Honest TV','htv'],['barcode','Barcode 615','barecode']];
+ var items=[['nile-night','Nile View','nile-view'],['ward','Ward Rehan','ward-rehan'],['jeep','Jeep Market','jeep-market'],['yatfkron','Yatfkron','yatfkron'],['cib-2','CIB','cib'],['elwagh','El Wagh El Akhar','el-wagh-el-akhar'],['amazon','Amazon','amazon'],['khatahmar','Khat Ahmar','khat-ahmar'],['drp9-cover','DRP9','drp9'],['htv','Honest TV','htv'],['barcode','Barcode 615','barecode']];
  reel.innerHTML='<div class="wrap"><p class="eyebrow">Every frame</p><h2>One team, <em>start to finish.</em></h2></div><div class="fxtrack">'+items.map(function(x){return '<a href="'+base+'work/'+x[2]+'/"><img src="'+base+'assets/cv/'+x[0]+'.webp" alt="Still from '+x[1]+'" loading="lazy"><span>'+x[1]+'</span></a>'}).join('')+'<a class="fxend" href="'+base+'work/"><span>See all our work &#8599;</span></a></div>';
  work.parentNode.insertBefore(reel,work.nextSibling);
  rise(reel.querySelector('h2'),reel);
