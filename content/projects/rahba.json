@@ -1,0 +1,41 @@
+{
+  "name": "Rahba",
+  "name_ar": "رهبة",
+  "visible": true,
+  "section": "film",
+  "position": 10,
+  "kind": "Trailer and music video",
+  "line": "Film and TV · Trailer and music video",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Rahba",
+  "description": "Dance numbers, comic scenes and a street fight.",
+  "tagline": "",
+  "story": "Dance numbers, comic scenes and a street fight.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Visual effects"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Rahba (رهبة): trailer and music video | ARMS Media Solutions",
+    "description": "The trailer for Rahba: dance numbers, comic scenes and a street fight. Film by ARMS Media Solutions, visual effects."
+  }
+}

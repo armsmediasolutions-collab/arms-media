@@ -1,0 +1,41 @@
+{
+  "name": "Ana wi Baba wi Mama",
+  "name_ar": "أنا وبابا وماما",
+  "visible": true,
+  "section": "film",
+  "position": 20,
+  "kind": "Film and TV",
+  "line": "Film and TV · Trailers",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Ana wi Baba wi Mama",
+  "description": "A family comedy: a mother, a father and three children at home.",
+  "tagline": "",
+  "story": "A family comedy: a mother, a father and three children at home.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Trailer · Edit & post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Ana wi Baba wi Mama: trailer | ARMS Media Solutions",
+    "description": "Trailer for Ana wi Baba wi Mama: a family comedy: a mother, a father and three children at home. Film by ARMS Media Solutions."
+  }
+}

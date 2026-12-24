@@ -1,0 +1,46 @@
+{
+  "name": "Jeep Market",
+  "name_ar": "",
+  "visible": true,
+  "section": "ai",
+  "position": 10,
+  "kind": "AI commercial, documentary and more",
+  "line": "Automotive · AI film, documentary, infographic and event",
+  "categories": [
+    "ai",
+    "social"
+  ],
+  "client": "Jeep Market",
+  "description": "A film made with AI: a woman and a man in a garage, mechanics in blue overalls and Jeep vehicles.",
+  "tagline": "",
+  "story": "A film made with AI: a woman and a man in a garage, mechanics in blue overalls and Jeep vehicles.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "Automotive parts"
+    },
+    {
+      "label": "Project type",
+      "value": "AI commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "AI films"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Jeep Market: AI commercial and more | ARMS Media Solutions",
+    "description": "An AI commercial for Jeep Market: a film made with AI: a woman and a man in a garage, mechanics in blue overalls and Jeep vehicles."
+  }
+}

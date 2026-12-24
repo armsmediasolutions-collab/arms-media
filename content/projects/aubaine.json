@@ -1,0 +1,45 @@
+{
+  "name": "Aubaine",
+  "name_ar": "",
+  "visible": true,
+  "section": "big-names",
+  "position": 50,
+  "kind": "Social content",
+  "line": "Restaurants · Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Aubaine",
+  "description": "A restaurant terrace, friends at a table, a plated dessert and the Aubaine logo.",
+  "tagline": "Social content for Aubaine",
+  "story": "A restaurant terrace, friends at a table, a plated dessert and the Aubaine logo.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "Restaurants"
+    },
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Aubaine: social content | ARMS Media Solutions",
+    "description": "Social content for Aubaine: a restaurant terrace, friends at a table, a plated dessert and the Aubaine logo. Film by ARMS Media Solutions."
+  }
+}

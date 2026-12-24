@@ -1,0 +1,41 @@
+{
+  "name": "Speed Transportation",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 30,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Speed Transportation",
+  "description": "Vertical ads with a white car on a blue background and Arabic text.",
+  "tagline": "Ads for Speed Transportation",
+  "story": "Vertical ads with a white car on a blue background and Arabic text.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Speed Transportation: social content | ARMS Media Solutions",
+    "description": "Ads for Speed Transportation: vertical ads with a white car on a blue background and Arabic text. Film by ARMS Media Solutions."
+  }
+}

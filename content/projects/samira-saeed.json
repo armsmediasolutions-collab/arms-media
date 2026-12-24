@@ -1,0 +1,41 @@
+{
+  "name": "Samira Saeed",
+  "name_ar": "",
+  "visible": true,
+  "section": "music",
+  "position": 40,
+  "kind": "Music video",
+  "line": "Music video",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Samira Saeed",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "A music video for Samira Saeed",
+  "story": "Stills from the music video for Samira Saeed.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Music video"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Music video production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Samira Saeed: music video | ARMS Media Solutions",
+    "description": "Stills from the Samira Saeed music video. Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

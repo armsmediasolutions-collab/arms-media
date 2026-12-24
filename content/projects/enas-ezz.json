@@ -1,0 +1,41 @@
+{
+  "name": "Enas Ezz",
+  "name_ar": "",
+  "visible": true,
+  "section": "music",
+  "position": 20,
+  "kind": "Music video",
+  "line": "Music video",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Enas Ezz",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "A music video for Enas Ezz",
+  "story": "Stills from the music video for Enas Ezz.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Music video"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Music video production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Enas Ezz: music video | ARMS Media Solutions",
+    "description": "Stills from the Enas Ezz music video. Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

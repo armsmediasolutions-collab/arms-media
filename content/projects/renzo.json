@@ -1,0 +1,42 @@
+{
+  "name": "Renzo",
+  "name_ar": "",
+  "visible": true,
+  "section": "real-estate",
+  "position": 30,
+  "kind": "Social content",
+  "line": "Property app · Social video",
+  "categories": [
+    "realestate",
+    "social"
+  ],
+  "client": "Renzo",
+  "description": "A man in a suit holding a phone, then the Renzo end card.",
+  "tagline": "Social video for the Renzo app",
+  "story": "A man in a suit holding a phone, then the Renzo end card.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Real estate film production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Renzo: social content | ARMS Media Solutions",
+    "description": "Social video for the Renzo app: a man in a suit holding a phone, then the Renzo end card. Film by ARMS Media Solutions, production and post-production."
+  }
+}

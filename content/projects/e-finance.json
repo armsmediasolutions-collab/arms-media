@@ -1,0 +1,45 @@
+{
+  "name": "E-Finance",
+  "name_ar": "",
+  "visible": true,
+  "section": "big-names",
+  "position": 30,
+  "kind": "Infographic",
+  "line": "Fintech · Infographic",
+  "categories": [
+    "social"
+  ],
+  "client": "E-Finance",
+  "description": "An animated explainer with icons, a map and charts.",
+  "tagline": "An infographic for E-Finance",
+  "story": "An animated explainer with icons, a map and charts.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "Fintech"
+    },
+    {
+      "label": "Project type",
+      "value": "Infographic"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Infographics, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production: infographic, motion and editing"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "E-Finance: infographic | ARMS Media Solutions",
+    "description": "An infographic for E-Finance: an animated explainer with icons, a map and charts. Film by ARMS Media Solutions, post-production: infographic, motion and editing."
+  }
+}

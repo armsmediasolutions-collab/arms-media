@@ -1,0 +1,33 @@
+{
+  "name": "Film and TV post-production",
+  "page": "film-and-tv-post-production/index.html",
+  "lead": "We edit and finish trailers and films. Separately, our founder has edited 12 TV drama series and 5 feature films.",
+  "blocks": [
+    {
+      "heading": "What we have worked on",
+      "text": "Trailers for Asrar (أسرار), Khyana Asriya (خيانة عصرية) and Ana wi Baba wi Mama (أنا وبابا وماما), including a season two promo. Post-production on Rahba (رهبة), El Ganeina (الجنينة) and Barecode. A film shot in Petra (post-production)."
+    },
+    {
+      "heading": "What we do",
+      "text": "Editing, colour grading and finishing. For trailers we focus on pacing: what to show, and what to hold back."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can you cut a trailer from finished footage?",
+      "answer": "Yes. Several of our film and TV projects are trailers cut from existing material."
+    },
+    {
+      "question": "Do you do VFX?",
+      "answer": "Our founder started in visual effects. Tell us what the project needs and we will say what we can take on."
+    },
+    {
+      "question": "Do you work with other production companies?",
+      "answer": "Yes. Several of the projects above were post-production only."
+    }
+  ],
+  "seo": {
+    "title": "Film and TV post-production in Egypt | ARMS Media Solutions",
+    "description": "ARMS edits trailers and films, with colour grading and finishing, in Egypt. Production house in Sheikh Zayed, Giza."
+  }
+}

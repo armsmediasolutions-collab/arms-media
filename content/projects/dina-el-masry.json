@@ -1,0 +1,41 @@
+{
+  "name": "Dina El Masry",
+  "name_ar": "",
+  "visible": true,
+  "section": "music",
+  "position": 10,
+  "kind": "Music video",
+  "line": "Music video",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Dina El Masry",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "A music video for Dina El Masry",
+  "story": "Stills from the music video for Dina El Masry.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Music video"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Music video production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Dina El Masry: music video | ARMS Media Solutions",
+    "description": "Stills from the Dina El Masry music video. Production and Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

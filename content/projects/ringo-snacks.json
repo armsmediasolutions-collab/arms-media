@@ -1,0 +1,41 @@
+{
+  "name": "Ringo Snacks",
+  "name_ar": "",
+  "visible": true,
+  "section": "commercials",
+  "position": 60,
+  "kind": "Commercial",
+  "line": "Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Ringo Snacks",
+  "description": "A presenter on a red stage, people eating at home and the Ringo packs.",
+  "tagline": "A commercial for Ringo Snacks",
+  "story": "A presenter on a red stage, people eating at home and the Ringo packs.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Ringo Snacks: commercial | ARMS Media Solutions",
+    "description": "A commercial for Ringo Snacks: a presenter on a red stage, people eating at home and the Ringo packs. Film by ARMS Media Solutions."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Megan Tea",
+  "name_ar": "",
+  "visible": true,
+  "section": "commercials",
+  "position": 50,
+  "kind": "Commercial",
+  "line": "Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Megan Tea",
+  "description": "A bride and a bedroom, then a glass of iced tea and the pack.",
+  "tagline": "A commercial for Megan Tea",
+  "story": "A bride and a bedroom, then a glass of iced tea and the pack.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Megan Tea: commercial | ARMS Media Solutions",
+    "description": "A commercial for Megan Tea: a bride and a bedroom, then a glass of iced tea and the pack. Film by ARMS Media Solutions, production and post-production."
+  }
+}

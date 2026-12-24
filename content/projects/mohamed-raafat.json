@@ -1,0 +1,41 @@
+{
+  "name": "Mohamed Raafat",
+  "name_ar": "",
+  "visible": true,
+  "section": "music",
+  "position": 30,
+  "kind": "Music video",
+  "line": "Music video",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Mohamed Raafat",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "A music video for Mohamed Raafat",
+  "story": "Stills from the music video for Mohamed Raafat.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Music video"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Music video production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Mohamed Raafat: music video | ARMS Media Solutions",
+    "description": "Stills from the Mohamed Raafat music video. Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

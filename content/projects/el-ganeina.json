@@ -1,0 +1,41 @@
+{
+  "name": "El Ganeina",
+  "name_ar": "الجنينة",
+  "visible": true,
+  "section": "film",
+  "position": 30,
+  "kind": "Film and TV",
+  "line": "Film and TV",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "El Ganeina",
+  "description": "Comic scenes with two workers in blue overalls, an older man in a waistcoat and a woman in glasses.",
+  "tagline": "A film for El Ganeina",
+  "story": "Comic scenes with two workers in blue overalls, an older man in a waistcoat and a woman in glasses.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Visual effects"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "El Ganeina (الجنينة): film and TV work | ARMS Media Solutions",
+    "description": "A film for El Ganeina: comic scenes with two workers in blue overalls, an older man in a waistcoat and a woman in glasses. Film by ARMS Media Solutions."
+  }
+}

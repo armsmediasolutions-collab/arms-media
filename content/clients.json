@@ -1,0 +1,323 @@
+{
+  "line": "52 brands and counting.",
+  "clients": [
+    {
+      "name": "CIB",
+      "logo": "/uploads/logos/cib.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Amazon",
+      "logo": "/uploads/logos/amazon.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Madkour",
+      "logo": "/uploads/logos/madkour.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "E-Finance",
+      "logo": "/uploads/logos/e-finance.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Jeep Market",
+      "logo": "/uploads/logos/jeep-market.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "El Marakby Steel",
+      "logo": "/uploads/logos/el-marakby-steel.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Al-Gameya Al-Shareya Hospital",
+      "logo": "/uploads/logos/al-gameya-al-shareya-hospital.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "كبابجي عمر الرفاعي",
+      "logo": "/uploads/logos/client-8.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Abdelwahab Jewellery",
+      "logo": "/uploads/logos/abdelwahab-jewellery.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Chemical Partners",
+      "logo": "/uploads/logos/chemical-partners.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "SMA One",
+      "logo": "/uploads/logos/sma-one.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Nile View",
+      "logo": "/uploads/logos/nile-view.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Tikka Khan",
+      "logo": "/uploads/logos/tikka-khan.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Vir Advertising",
+      "logo": "/uploads/logos/vir-advertising.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Pronto Shoes",
+      "logo": "/uploads/logos/pronto-shoes.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Zaitoona Kitchen",
+      "logo": "/uploads/logos/zaitoona-kitchen.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Raydan",
+      "logo": "/uploads/logos/raydan.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Elezz For Designs & Decorations",
+      "logo": "/uploads/logos/elezz-for-designs-and-decorations.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Renzo",
+      "logo": "/uploads/logos/renzo.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "HAN Uniforms",
+      "logo": "/uploads/logos/han-uniforms.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "الأثير",
+      "logo": "/uploads/logos/client-21.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Caramel",
+      "logo": "/uploads/logos/caramel.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Water Melon",
+      "logo": "/uploads/logos/water-melon.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "جنة اللحوم للتوريدات",
+      "logo": "/uploads/logos/client-24.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Take A Break",
+      "logo": "/uploads/logos/take-a-break.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Aubaine",
+      "logo": "/uploads/logos/aubaine.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "La Maison",
+      "logo": "/uploads/logos/la-maison.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Speed Transportation",
+      "logo": "/uploads/logos/speed-transportation.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Farid Taxi",
+      "logo": "/uploads/logos/farid-taxi.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Jumltk",
+      "logo": "/uploads/logos/jumltk.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Power Gym",
+      "logo": "/uploads/logos/power-gym.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Safety Trip Tourism",
+      "logo": "/uploads/logos/safety-trip-tourism.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Haiah",
+      "logo": "/uploads/logos/haiah.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "MST",
+      "logo": "/uploads/logos/mst.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Hard Mission Construction",
+      "logo": "/uploads/logos/hard-mission-construction.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "/Rack",
+      "logo": "/uploads/logos/rack.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Sustain",
+      "logo": "/uploads/logos/sustain.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Gabal Consult",
+      "logo": "/uploads/logos/gabal-consult.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "WAI-S",
+      "logo": "/uploads/logos/wai-s.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Rise Personal",
+      "logo": "/uploads/logos/rise-personal.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "DRP9",
+      "logo": "/uploads/logos/drp9.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "لحمة",
+      "logo": "/uploads/logos/client-42.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Fasl Art Space",
+      "logo": "/uploads/logos/fasl-art-space.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Sajaya",
+      "logo": "/uploads/logos/sajaya.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Clinic Onde",
+      "logo": "/uploads/logos/clinic-onde.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Doaa Naeem",
+      "logo": "/uploads/logos/doaa-naeem.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "د. علاء محروس",
+      "logo": "/uploads/logos/client-47.webp",
+      "link": "",
+      "full_tile": true
+    },
+    {
+      "name": "Dr. Ihab Kamal",
+      "logo": "/uploads/logos/dr-ihab-kamal.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Dr. Sherif Elgarhy",
+      "logo": "/uploads/logos/dr-sherif-elgarhy.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "الدكتور أحمد أشرف عيسى",
+      "logo": "/uploads/logos/client-50.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "DRP9 Tech",
+      "logo": "/uploads/logos/drp9-tech.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "Apparate",
+      "logo": "/uploads/logos/apparate.webp",
+      "link": "",
+      "full_tile": false
+    },
+    {
+      "name": "PUD Consultants",
+      "logo": "/uploads/logos/pud-consultants.webp",
+      "link": "https://www.pudconsultants.com/",
+      "full_tile": false
+    }
+  ]
+}

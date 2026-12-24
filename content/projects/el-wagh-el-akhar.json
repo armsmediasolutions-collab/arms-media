@@ -1,0 +1,41 @@
+{
+  "name": "El Wagh El Akhar",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 40,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "El Wagh El Akhar",
+  "description": "A dark studio with white light bars and a woman presenter.",
+  "tagline": "",
+  "story": "A dark studio with white light bars and a woman presenter.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "El Wagh El Akhar: TV channel design | ARMS Media Solutions",
+    "description": "El Wagh El Akhar: a dark studio with white light bars and a woman presenter. Film by ARMS Media Solutions, production and post-production."
+  }
+}

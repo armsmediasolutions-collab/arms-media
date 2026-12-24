@@ -1,0 +1,41 @@
+{
+  "name": "Hard Mission Construction",
+  "name_ar": "",
+  "visible": true,
+  "section": "commercials",
+  "position": 20,
+  "kind": "Presentation film",
+  "line": "Construction · Corporate presentation",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Hard Mission Construction",
+  "description": "An edit of the company presentation, with 360 degree views and project shots.",
+  "tagline": "A presentation film for Hard Mission Construction",
+  "story": "An edit of the company presentation, with 360 degree views and project shots.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "presentation film"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Hard Mission: presentation film | ARMS Media Solutions",
+    "description": "A presentation film for Hard Mission Construction: an edit of the company presentation, with 360 degree views and project shots."
+  }
+}

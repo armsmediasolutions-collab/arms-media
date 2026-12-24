@@ -1,0 +1,46 @@
+{
+  "name": "CIB",
+  "name_ar": "",
+  "visible": true,
+  "section": "big-names",
+  "position": 10,
+  "kind": "Commercial",
+  "line": "Banking · Commercial · Event",
+  "categories": [
+    "commercials",
+    "social"
+  ],
+  "client": "CIB",
+  "description": "People in offices and a training room, a woman in red, and the CIB building at the end.",
+  "tagline": "",
+  "story": "People in offices and a training room, a woman in red, and the CIB building at the end.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "Bank"
+    },
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "CIB: Commercial | ARMS Media Solutions",
+    "description": "A commercial for CIB: people in offices and a training room, a woman in red, and the CIB building at the end. Film by ARMS Media Solutions."
+  }
+}

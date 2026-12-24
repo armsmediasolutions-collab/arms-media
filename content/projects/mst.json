@@ -1,0 +1,41 @@
+{
+  "name": "MST",
+  "name_ar": "",
+  "visible": true,
+  "section": "infographics",
+  "position": 10,
+  "kind": "Infographic",
+  "line": "Infographic",
+  "categories": [
+    "social"
+  ],
+  "client": "MST",
+  "description": "A white-background explainer with icons and short lines of text.",
+  "tagline": "An explainer for MST",
+  "story": "A white-background explainer with icons and short lines of text.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Infographic"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Infographics, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "MST: infographic | ARMS Media Solutions",
+    "description": "An explainer for MST: a white-background explainer with icons and short lines of text. Film by ARMS Media Solutions, production and post-production."
+  }
+}

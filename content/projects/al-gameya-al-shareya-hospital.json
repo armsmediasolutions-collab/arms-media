@@ -1,0 +1,41 @@
+{
+  "name": "Al-Gameya Al-Shareya Hospital",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 70,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Al-Gameya Al-Shareya Hospital",
+  "description": "A man in a dark outfit speaks to camera, followed by information cards.",
+  "tagline": "Content for Al-Gameya Al-Shareya Hospital",
+  "story": "A man in a dark outfit speaks to camera, followed by information cards.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Al-Gameya Hospital: social content | ARMS Media Solutions",
+    "description": "Content for Al-Gameya Al-Shareya Hospital: a man in a dark outfit speaks to camera, followed by information cards. Film by ARMS Media Solutions."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "SMA One",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 80,
+  "kind": "TV channel",
+  "line": "TV channel · Identity, show packaging and social content",
+  "categories": [
+    "social",
+    "tvfilm"
+  ],
+  "client": "SMA One shows",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "",
+  "story": "Stills of the packaging for SMA One’s programmes.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "SMA One: channel design | ARMS Media Solutions",
+    "description": "Stills from the SMA One channel design. Production and Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

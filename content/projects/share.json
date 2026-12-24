@@ -1,0 +1,41 @@
+{
+  "name": "Share",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 70,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Share",
+  "description": "Hands using phones, a soldier in a helmet and a studio with the Share logo.",
+  "tagline": "A promo for Share",
+  "story": "Hands using phones, a soldier in a helmet and a studio with the Share logo.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Share: TV channel design | ARMS Media Solutions",
+    "description": "A promo for Share: hands using phones, a soldier in a helmet and a studio with the Share logo. Film by ARMS Media Solutions."
+  }
+}

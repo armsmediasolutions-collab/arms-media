@@ -1,0 +1,41 @@
+{
+  "name": "Sajaya",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 80,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Sajaya",
+  "description": "Three different men speak to camera, seated in front of the green and white Sajaya wall.",
+  "tagline": "Vertical ads for Sajaya",
+  "story": "Three different men speak to camera, seated in front of the green and white Sajaya wall.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Sajaya: social content | ARMS Media Solutions",
+    "description": "Vertical ads for Sajaya: three different men speak to camera, seated in front of the green and white Sajaya wall. Film by ARMS Media Solutions."
+  }
+}

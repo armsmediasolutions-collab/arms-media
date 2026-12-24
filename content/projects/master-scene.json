@@ -1,0 +1,41 @@
+{
+  "name": "Master Scene",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 20,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Master Scene",
+  "description": "A show studio with a presenter, judges and a big screen, plus Arabic title cards.",
+  "tagline": "",
+  "story": "A show studio with a presenter, judges and a big screen, plus Arabic title cards.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Master Scene: TV channel design | ARMS Media Solutions",
+    "description": "Master Scene: a show studio with a presenter, judges and a big screen, plus Arabic title cards. Film by ARMS Media Solutions, post-production."
+  }
+}

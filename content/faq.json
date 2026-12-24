@@ -1,0 +1,64 @@
+{
+  "lead": "Short answers about who we are and how we work. If yours is not here, message us on WhatsApp.",
+  "groups": [
+    {
+      "title": "The company",
+      "questions": [
+        {
+          "question": "What is ARMS Media Solutions?",
+          "answer": "A production house in Egypt. It makes commercials, property films, TV graphics, music videos, event productions, social content, infographics and AI video."
+        },
+        {
+          "question": "Where are you based?",
+          "answer": "In Sheikh Zayed, Giza, part of Greater Cairo, Egypt. See the Where we are page."
+        },
+        {
+          "question": "Who founded it?",
+          "answer": "Mohamed Nabil Saber, a film director and editor with more than twenty years in film, TV and advertising, started ARMS in 2020."
+        },
+        {
+          "question": "Who are your clients?",
+          "answer": "They include CIB, Amazon, E-Finance, El Marakby Steel, Aubaine, Nile View, Katameya Garden Club and several TV channels and artists. See the work page."
+        }
+      ]
+    },
+    {
+      "title": "Working with us",
+      "questions": [
+        {
+          "question": "How do I start a project?",
+          "answer": "Message us on WhatsApp or call +20 120 777 66 19 with a short brief. We reply with questions or a quote."
+        },
+        {
+          "question": "How much does a film cost?",
+          "answer": "We price after reading the brief, because the length, locations, cast and versions change the cost a great deal."
+        },
+        {
+          "question": "Do you work in Arabic and English?",
+          "answer": "Yes. We write and produce in both."
+        },
+        {
+          "question": "Do you work with agencies?",
+          "answer": "Yes. We work with brands directly and with agencies. Tell us who you work with and we will fit in."
+        }
+      ]
+    },
+    {
+      "title": "What we make",
+      "questions": [
+        {
+          "question": "Do you make property films?",
+          "answer": "Yes. See our real estate video production page, with a film for Nile View, a film for Katameya Garden Club and social video for the Renzo app."
+        },
+        {
+          "question": "Do you use AI?",
+          "answer": "Yes, for some projects, always with a director choosing every shot. We label AI work as AI work."
+        },
+        {
+          "question": "Can I watch the films on the site?",
+          "answer": "Yes. Press Watch on any project and it plays on the page. The original is also on Google Drive."
+        }
+      ]
+    }
+  ]
+}

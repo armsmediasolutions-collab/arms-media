@@ -1,0 +1,46 @@
+{
+  "name": "PUD",
+  "name_ar": "",
+  "visible": true,
+  "section": "real-estate",
+  "position": 40,
+  "kind": "AI film · Real estate",
+  "line": "Real estate · AI film",
+  "categories": [
+    "ai",
+    "realestate"
+  ],
+  "client": "PUD",
+  "description": "A film for PUD Consultants marking 60 years of planning and urban development, made with AI and directed by people.",
+  "tagline": "A film for PUD, 60 years of planning and urban development",
+  "story": "A film for PUD Consultants marking 60 years of planning and urban development, made with AI and directed by people.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "Real estate"
+    },
+    {
+      "label": "Project type",
+      "value": "AI film"
+    },
+    {
+      "label": "Services delivered",
+      "value": "AI films, generative production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "AI production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "PUD: AI film | ARMS Media Solutions",
+    "description": "A film for PUD Consultants marking 60 years of planning and urban development, made with AI and directed by people."
+  }
+}

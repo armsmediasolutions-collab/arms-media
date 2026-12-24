@@ -1,0 +1,49 @@
+{
+  "name": "DRP9",
+  "name_ar": "",
+  "visible": true,
+  "section": "ai",
+  "position": 20,
+  "kind": "AI-assisted social content",
+  "line": "Fashion · AI-assisted social content",
+  "categories": [
+    "ai"
+  ],
+  "client": "DRP9",
+  "description": "Short fashion and street clips of young people in DRP9 clothes, ending on the DRP9 logo.",
+  "tagline": "Three social films for DRP9, a creator marketplace for T-shirt drops.",
+  "story": "Short vertical films that show each drop the way people meet it online: on the beach, in a bedroom, on the street, then in the app.",
+  "facts": [
+    {
+      "label": "Client",
+      "value": "DRP9"
+    },
+    {
+      "label": "Project type",
+      "value": "Content creation"
+    },
+    {
+      "label": "Services delivered",
+      "value": "AI films"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & post-production"
+    },
+    {
+      "label": "Format",
+      "value": "Vertical 9:16, social"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "DRP9: AI-assisted social content | ARMS Media Solutions",
+    "description": "Social content for DRP9: short fashion and street clips of young people in DRP9 clothes, ending on the DRP9 logo. Film by ARMS Media Solutions."
+  }
+}

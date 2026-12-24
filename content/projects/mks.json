@@ -1,0 +1,45 @@
+{
+  "name": "El Marakby Steel (MKS)",
+  "name_ar": "",
+  "visible": true,
+  "section": "big-names",
+  "position": 40,
+  "kind": "Commercial",
+  "line": "Industry · Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "MKS",
+  "description": "The MKS building, machinery, molten metal and workers in a steel factory.",
+  "tagline": "A film for El Marakby Steel",
+  "story": "The MKS building, machinery, molten metal and workers in a steel factory.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "Steel"
+    },
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "El Marakby Steel (MKS): commercial | ARMS Media Solutions",
+    "description": "A film for El Marakby Steel: the MKS building, machinery, molten metal and workers in a steel factory. Film by ARMS Media Solutions."
+  }
+}

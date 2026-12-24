@@ -1,0 +1,273 @@
+# The editing panel (app.pagescms.org). Ask before changing this file.
+media:
+  - name: images
+    label: Pictures
+    icon: Image01
+    input: uploads/images
+    output: /uploads/images
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 15MB
+  - name: logos
+    label: Client logos
+    icon: Image02
+    input: uploads/logos
+    output: /uploads/logos
+    extensions: [png, webp, jpg, jpeg]
+    rename: safe
+    maxsize: 5MB
+  - name: films
+    label: Films
+    icon: Video01
+    input: uploads/films
+    output: /uploads/films
+    extensions: [mp4]
+    rename: safe
+    maxsize: 20MB
+
+components:
+  search:
+    label: Google and sharing
+    type: object
+    collapsible: { collapsed: true }
+    fields:
+      - { name: title, label: Page title in Google, type: string, description: "Best under 60 characters." }
+      - { name: description, label: Short text in Google, type: text, description: "Best under 155 characters." }
+  questions:
+    label: Questions and answers
+    type: object
+    list: { collapsible: { collapsed: true, summary: "{question}" } }
+    fields:
+      - { name: question, label: Question, type: string, required: true }
+      - { name: answer, label: Answer, type: text, required: true }
+
+content:
+  - name: projects
+    label: Projects and films
+    icon: Film01
+    type: collection
+    path: content/projects
+    format: json
+    subfolders: false
+    filename: { template: "{primary}.json", field: create }
+    operations: { rename: false, delete: false }
+    create: { label: Add a project }
+    view:
+      primary: name
+      fields: [name, client, section, visible]
+      search: [name, client, kind]
+      sort: [name, section]
+      default: { sort: name, order: asc }
+    fields:
+      - { name: name, label: Project name, type: string, required: true }
+      - { name: name_ar, label: Arabic name, type: string, description: "Optional. Shown beside the English name." }
+      - { name: visible, label: Show on the website, type: boolean, default: true, description: "Turn off to hide a project without losing it." }
+      - name: section
+        label: Section on the Work page
+        type: select
+        required: true
+        options:
+          values:
+            - { value: big-names, label: Banks and brands }
+            - { value: real-estate, label: Real estate }
+            - { value: commercials, label: Commercials }
+            - { value: film, label: TV and film }
+            - { value: channels, label: TV channels }
+            - { value: social, label: Social and motion }
+            - { value: music, label: Music and events }
+            - { value: events, label: Events }
+            - { value: ai, label: AI productions }
+            - { value: infographics, label: Infographic work }
+      - { name: position, label: Order in that section, type: number, description: "Smaller numbers come first: 5 comes before 10. Leave empty to put it last." }
+      - name: categories
+        label: Filters
+        type: select
+        required: true
+        description: "Which filter buttons show this project. The first one is the main one."
+        options:
+          multiple: true
+          values:
+            - { value: commercials, label: Commercials }
+            - { value: realestate, label: Real estate }
+            - { value: tvfilm, label: TV and film }
+            - { value: social, label: Social and motion }
+            - { value: ai, label: AI productions }
+      - { name: kind, label: Type of work, type: string, required: true, description: "For example: Brand film, Commercial, Trailer." }
+      - { name: line, label: Line above the title, type: string, description: "For example: Real estate · Commercial." }
+      - { name: client, label: Client, type: string }
+      - { name: description, label: Short description, type: text, required: true, description: "One or two sentences for the project card." }
+      - { name: tagline, label: Tagline, type: string, description: "The line under the title on the project page." }
+      - { name: story, label: Story, type: text, description: "The longer text on the project page. Leave an empty line between paragraphs." }
+      - name: facts
+        label: Project details
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{label}: {value}" } }
+        default:
+          - { label: Project type, value: "" }
+          - { label: Services delivered, value: "" }
+          - { label: ARMS role, value: "" }
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: value, label: Text, type: string }
+      - { name: cover, label: Cover picture, type: image, description: "New projects need one. Wide, at least 1600 pixels across. On older projects, leave empty to keep the current picture.", options: { media: images } }
+      - { name: film_file, label: Film file, type: file, description: "MP4, up to 20 MB. On older projects, leave empty to keep the current film.", options: { media: films, extensions: [mp4] } }
+      - { name: film_link, label: Or a film link, type: string, description: "For bigger films: a YouTube, Vimeo or Google Drive link. A Drive film must be shared with anyone who has the link." }
+      - { name: stills, label: Stills, type: image, description: "Three wide pictures look best. On older projects, new stills replace the current ones.", options: { media: images, multiple: { max: 12 } } }
+      - name: more_films
+        label: More films for this project
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: film_file, label: Film file, type: file, description: "MP4, up to 20 MB.", options: { media: films, extensions: [mp4] } }
+          - { name: film_link, label: Or a film link, type: string }
+          - { name: cover, label: Cover picture, type: image, options: { media: images } }
+          - { name: text, label: Text, type: text }
+      - name: service_pages
+        label: Also add to these service pages
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: tv-commercial-production-egypt, label: TV commercials }
+            - { value: real-estate-video-production, label: Real estate films }
+            - { value: ai-video-production, label: AI video }
+            - { value: tv-channel-branding-and-promos, label: TV channel branding }
+            - { value: film-and-tv-post-production, label: Film and TV post-production }
+            - { value: music-video-production-egypt, label: Music videos }
+            - { value: event-production-and-coverage, label: Events }
+            - { value: motion-graphics-and-infographics, label: Motion graphics }
+            - { value: social-media-video-content, label: Social media content }
+      - name: industry
+        label: Also add to the Industries page
+        type: select
+        description: "Needs a cover picture above."
+        options:
+          values:
+            - { value: real-estate, label: Real estate and property }
+            - { value: banking, label: Banking and fintech }
+            - { value: retail, label: Retail and e-commerce }
+            - { value: food, label: Food and hospitality }
+            - { value: industry, label: Automotive and industry }
+            - { value: healthcare, label: Healthcare }
+            - { value: media, label: "TV, film and music" }
+      - { name: seo, component: search }
+
+  - name: home
+    label: Homepage
+    icon: Home01
+    type: file
+    path: content/home.json
+    format: json
+    operations: { delete: false }
+    fields:
+      - { name: intro, label: Text under the main title, type: text, required: true }
+      - name: projects
+        label: Projects on the homepage
+        type: reference
+        description: "Drag to change the order."
+        options: { collection: projects, multiple: true, value: "{basename}", label: "{primary}", search: "fields.name,fields.client" }
+      - name: numbers
+        label: The numbers
+        type: object
+        fields:
+          - { name: brands, label: Brands served, type: number, required: true }
+          - { name: films, label: "Films, reels and ads delivered", type: number, required: true }
+          - { name: years, label: Years of experience, type: number, required: true }
+          - { name: features, label: Feature films edited, type: number, required: true }
+      - { name: real_estate_text, label: Real estate text, type: text }
+      - { name: ai_text, label: AI production text, type: text }
+      - { name: contact_text, label: Start a project text, type: text }
+
+  - name: clients
+    label: Client logos
+    icon: UserGroup
+    type: file
+    path: content/clients.json
+    format: json
+    operations: { delete: false }
+    fields:
+      - { name: line, label: Line above the logos, type: string }
+      - name: clients
+        label: Clients
+        type: object
+        description: "Drag to change the order."
+        list: { collapsible: { collapsed: true, summary: "{name}" } }
+        fields:
+          - { name: name, label: Client name, type: string, required: true }
+          - { name: logo, label: Logo, type: image, required: true, description: "PNG with a transparent background works best.", options: { media: logos } }
+          - { name: link, label: Website link, type: string, description: "Optional. Starts with https://" }
+          - { name: full_tile, label: Logo fills the whole tile, type: boolean, default: false }
+
+  - name: contact
+    label: Phone and WhatsApp
+    icon: Call
+    type: file
+    path: content/contact.json
+    format: json
+    operations: { delete: false }
+    fields:
+      - { name: phone, label: Phone, type: string, required: true, description: "With the country code. Changes every page of the site." }
+      - { name: whatsapp, label: WhatsApp, type: string, required: true, description: "With the country code. Every WhatsApp button uses this number." }
+
+  - name: faq
+    label: Questions page
+    icon: HelpCircle
+    type: file
+    path: content/faq.json
+    format: json
+    operations: { delete: false }
+    fields:
+      - { name: lead, label: Intro, type: text }
+      - name: groups
+        label: Groups
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, label: Group title, type: string, required: true }
+          - { name: questions, component: questions }
+
+  - name: work
+    label: Work page sections
+    icon: LayoutGrid
+    type: file
+    path: content/work.json
+    format: json
+    operations: { delete: false }
+    fields:
+      - name: sections
+        label: Sections
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: id, type: string, hidden: true }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: text, label: Text, type: text }
+
+  - name: pages
+    label: Page text
+    icon: File01
+    type: collection
+    path: content/pages
+    format: json
+    subfolders: false
+    operations: false
+    view: { primary: name, fields: [name], search: [name], default: { sort: name, order: asc } }
+    fields:
+      - { name: name, label: Page, type: string, readonly: true }
+      - { name: page, type: string, hidden: true }
+      - { name: lead, label: Intro, type: text }
+      - name: blocks
+        label: Text blocks
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{heading}" } }
+        description: "Edit the text here. Adding or moving blocks does not change the page."
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: text, label: Text, type: text, description: "Leave an empty line between paragraphs. Start lines with 1. 2. 3. for a numbered list." }
+      - { name: questions, component: questions }
+      - { name: seo, component: search }
+
+settings:
+  config: false
+  content: { merge: true }

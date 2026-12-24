@@ -1,0 +1,41 @@
+{
+  "name": "Farid Taxi",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 40,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Farid Taxi",
+  "description": "Vertical ads that show the Farid Taxi app next to a driver in a red jacket.",
+  "tagline": "Ads for Farid Taxi",
+  "story": "Vertical ads that show the Farid Taxi app next to a driver in a red jacket.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Farid Taxi: social content | ARMS Media Solutions",
+    "description": "Ads for Farid Taxi: vertical ads that show the Farid Taxi app next to a driver in a red jacket. Film by ARMS Media Solutions."
+  }
+}

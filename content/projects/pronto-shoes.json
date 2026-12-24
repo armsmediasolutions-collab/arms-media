@@ -1,0 +1,41 @@
+{
+  "name": "Pronto Shoes",
+  "name_ar": "",
+  "visible": true,
+  "section": "commercials",
+  "position": 10,
+  "kind": "Commercial",
+  "line": "Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Pronto Shoes",
+  "description": "Legs and shoes walking across a red set, ending on the Pronto logo.",
+  "tagline": "A commercial for Pronto Shoes",
+  "story": "Legs and shoes walking across a red set, ending on the Pronto logo.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Pronto Shoes: commercial | ARMS Media Solutions",
+    "description": "A commercial for Pronto Shoes: legs and shoes walking across a red set, ending on the Pronto logo. Film by ARMS Media Solutions."
+  }
+}

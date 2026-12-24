@@ -1,0 +1,41 @@
+{
+  "name": "Partnerz Glass",
+  "name_ar": "",
+  "visible": true,
+  "section": "commercials",
+  "position": 30,
+  "kind": "Commercial",
+  "line": "Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Partnerz Glass",
+  "description": "Young people together at a table, with close-ups of glass and phone screens.",
+  "tagline": "A commercial for Partnerz Glass",
+  "story": "Young people together at a table, with close-ups of glass and phone screens.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Partnerz Glass: commercial | ARMS Media Solutions",
+    "description": "A commercial for Partnerz Glass: young people together at a table, with close-ups of glass and phone screens. Film by ARMS Media Solutions."
+  }
+}

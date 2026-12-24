@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {
+      "id": "big-names",
+      "title": "Banks and brands",
+      "text": "Work for a bank, a marketplace, a fintech, a steel maker and a restaurant."
+    },
+    {
+      "id": "real-estate",
+      "title": "Real estate",
+      "text": "Launch films for developers and clubs."
+    },
+    {
+      "id": "commercials",
+      "title": "Commercials",
+      "text": "TV and digital commercials, from script to final grade."
+    },
+    {
+      "id": "film",
+      "title": "TV and film",
+      "text": "Trailers, drama and features we edited and finished."
+    },
+    {
+      "id": "channels",
+      "title": "TV channels",
+      "text": "Channel identities, promos and studio looks."
+    },
+    {
+      "id": "social",
+      "title": "Social and motion",
+      "text": "Video, design and motion content for brands."
+    },
+    {
+      "id": "music",
+      "title": "Music and events",
+      "text": "Work with artists. These are stills; ask us for the films."
+    },
+    {
+      "id": "events",
+      "title": "Events",
+      "text": "Launch nights and concert graphics."
+    },
+    {
+      "id": "ai",
+      "title": "AI productions",
+      "text": "Films and content made with AI, directed by people."
+    },
+    {
+      "id": "infographics",
+      "title": "Infographic work",
+      "text": "Animated explainers."
+    }
+  ]
+}

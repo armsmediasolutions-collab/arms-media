@@ -1,0 +1,37 @@
+{
+  "name": "Video production company in Sheikh Zayed, Giza",
+  "page": "video-production-company-sheikh-zayed/index.html",
+  "lead": "ARMS Media Solutions is a production house based in Sheikh Zayed, Giza, part of Greater Cairo, Egypt. Our founder, Mohamed Nabil Saber, started the company in 2020 after more than twenty years in film, television and advertising.",
+  "blocks": [
+    {
+      "heading": "Who we work for",
+      "text": "Property developers, banks, retailers, food and drink brands, TV channels, artists and event organisers. Our clients include CIB, Amazon, E-Finance and El Marakby Steel."
+    },
+    {
+      "heading": "What we do",
+      "text": "Commercials, property films, TV channel graphics, music videos, event production, social content, animated infographics and AI video. Each has its own page on this site."
+    },
+    {
+      "heading": "Get in touch",
+      "text": "Message us on WhatsApp or call +20 120 777 66 19. If you would like to see work first, start with our work page."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where exactly are you?",
+      "answer": "In Sheikh Zayed, Giza. Send us a message for the address and directions."
+    },
+    {
+      "question": "Do you work in Cairo?",
+      "answer": "Yes. Sheikh Zayed is part of Greater Cairo. Tell us where the shoot is and we will plan around it."
+    },
+    {
+      "question": "When was ARMS founded?",
+      "answer": "In 2020, by film director Mohamed Nabil Saber."
+    }
+  ],
+  "seo": {
+    "title": "Video production in Sheikh Zayed, Giza | ARMS Media Solutions",
+    "description": "ARMS Media Solutions is a video production company in Sheikh Zayed, Giza, serving Greater Cairo and Egypt. Commercials, property films, TV graphics, music videos and AI video."
+  }
+}

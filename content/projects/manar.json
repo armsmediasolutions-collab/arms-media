@@ -1,0 +1,41 @@
+{
+  "name": "Manar",
+  "name_ar": "",
+  "visible": true,
+  "section": "music",
+  "position": 50,
+  "kind": "Music video",
+  "line": "Music video",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Manar",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "A music video for Manar",
+  "story": "Stills from the music video for Manar.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Music video"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Music video production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Manar: music video | ARMS Media Solutions",
+    "description": "Stills from the Manar music video. Production and Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

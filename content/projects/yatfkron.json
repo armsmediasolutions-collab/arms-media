@@ -1,0 +1,41 @@
+{
+  "name": "Yatfkron",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 50,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Yatfkron",
+  "description": "A black and white promo: an old building, a child, an empty theatre and a man at a desk.",
+  "tagline": "A promo for Yatfkron",
+  "story": "A black and white promo: an old building, a child, an empty theatre and a man at a desk.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Yatfkron: TV channel design | ARMS Media Solutions",
+    "description": "A promo for Yatfkron: a black and white promo: an old building, a child, an empty theatre and a man at a desk. Film by ARMS Media Solutions."
+  }
+}

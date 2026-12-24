@@ -1,0 +1,37 @@
+{
+  "name": "AI video production in Egypt",
+  "page": "ai-video-production/index.html",
+  "lead": "We make films with AI the same way we make films with cameras. A person writes the script, plans the shots, picks the takes and grades the result. The AI draws the pictures.",
+  "blocks": [
+    {
+      "heading": "What we have made with AI",
+      "text": "Our AI commercial for Jeep Market used no cameras at all. We also made a documentary for Jeep Market that covers 24 years, much of which was never filmed, from recordings of the people who were there.\n\nFor DRP9 we produce social content with AI drafts that an editor checks frame by frame before publishing."
+    },
+    {
+      "heading": "Where AI helps and where it does not",
+      "text": "It works well for scenes that would be too expensive or impossible to shoot, for fast drafts and for archive-style storytelling. It is weaker with exact products, real people and anything that has to match a brand guide to the pixel, so we plan those parts by hand.\n\nBecause a director is involved at each step, the film has a consistent look and pace, which is what separates it from a stack of generated clips."
+    },
+    {
+      "heading": "Our process",
+      "text": "1. We start with the brief and write a script as for any film.\n2. We draw a storyboard and decide which shots should be AI and which should be real footage or graphics.\n3. We generate, select and edit, then grade the whole film so it looks like one piece."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Is AI video cheaper than a normal shoot?",
+      "answer": "Sometimes. It depends on what you need. Scenes that would need a location, a crew and a cast can cost less with AI, but careful selection and editing still take time. We give a quote once we have read the brief."
+    },
+    {
+      "question": "Do you disclose that a film uses AI?",
+      "answer": "Yes. We label AI work on our site as AI work, and we advise clients to be open with their audience as well."
+    },
+    {
+      "question": "Who owns the film?",
+      "answer": "The terms are agreed in the contract before we start. Send us your brief and we will go through them."
+    }
+  ],
+  "seo": {
+    "title": "AI video production in Egypt | ARMS Media Solutions",
+    "description": "ARMS makes AI films and commercials with a director in charge: script, storyboard, edit and colour. Production house in Sheikh Zayed, Giza, Egypt."
+  }
+}

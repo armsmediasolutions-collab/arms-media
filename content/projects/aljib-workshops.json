@@ -1,0 +1,41 @@
+{
+  "name": "Aljib Workshops",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 90,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Aljib Workshops",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "Workshop visuals for Aljib",
+  "story": "Stills of the workshop visuals made for Aljib.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Aljib Workshops: social content | ARMS Media Solutions",
+    "description": "Stills from the Aljib Workshops social content. Production and Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

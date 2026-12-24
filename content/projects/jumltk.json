@@ -1,0 +1,41 @@
+{
+  "name": "Jumltk",
+  "name_ar": "",
+  "visible": true,
+  "section": "infographics",
+  "position": 20,
+  "kind": "Infographic",
+  "line": "Infographic",
+  "categories": [
+    "social"
+  ],
+  "client": "Jumltk",
+  "description": "An animated explainer for the Jumltk wholesale app, with app screens and Arabic text.",
+  "tagline": "An explainer for Jumltk",
+  "story": "An animated explainer for the Jumltk wholesale app, with app screens and Arabic text.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Infographic"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Infographics, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Jumltk: infographic | ARMS Media Solutions",
+    "description": "An explainer for Jumltk: an animated explainer for the Jumltk wholesale app, with app screens and Arabic text. Film by ARMS Media Solutions."
+  }
+}

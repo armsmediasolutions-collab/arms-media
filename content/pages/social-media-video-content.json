@@ -1,0 +1,33 @@
+{
+  "name": "Social media video content",
+  "page": "social-media-video-content/index.html",
+  "lead": "We make the video, motion and design content a brand posts every week, in Arabic and English, and keep the look consistent across the feed.",
+  "blocks": [
+    {
+      "heading": "Brands we make content for",
+      "text": "Abdelwahab Jewellery, HAN Uniforms, Aubaine, Farid Taxi, Speed Transportation, Al Ather Factory, Al-Gameya Al-Shareya Hospital, Sajaya, Fasl Art Space, Aljib Workshops and DRP9."
+    },
+    {
+      "heading": "What we handle",
+      "text": "Concepts and copy, design, motion, photography and video, and publishing support. We can also plan the content calendar with you."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Do you manage the accounts?",
+      "answer": "We make the content. If you want us to publish and manage accounts as well, tell us and we will say what we can take on."
+    },
+    {
+      "question": "Do you write the copy?",
+      "answer": "Yes, in Arabic and English."
+    },
+    {
+      "question": "Can you work with an agency?",
+      "answer": "Yes. Tell us who you work with and we will fit in."
+    }
+  ],
+  "seo": {
+    "title": "Social media video content production | ARMS Media Solutions",
+    "description": "ARMS produces video and motion content for social media in Egypt: campaigns, reels and brand content for Abdelwahab Jewellery, HAN, Aubaine and more."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Amazon",
+  "name_ar": "",
+  "visible": true,
+  "section": "big-names",
+  "position": 20,
+  "kind": "Commercial",
+  "line": "E-commerce · Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Amazon",
+  "description": "A 24-second film with phone mock-ups and an offer.",
+  "tagline": "An 11.11 sale film for Amazon.eg",
+  "story": "A 24-second film with phone mock-ups and an offer.",
+  "facts": [
+    {
+      "label": "Sector",
+      "value": "E-commerce"
+    },
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Amazon: commercial | ARMS Media Solutions",
+    "description": "An 11.11 sale film for Amazon.eg: a 24-second film with phone mock-ups and an offer. Film by ARMS Media Solutions, post-production."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Asrar",
+  "name_ar": "أسرار",
+  "visible": true,
+  "section": "film",
+  "position": 60,
+  "kind": "Film and TV",
+  "line": "Film and TV · Trailer",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Asrar",
+  "description": "A trailer with night scenes, a villa and a gold title at the end.",
+  "tagline": "Trailer for Asrar",
+  "story": "A trailer with night scenes, a villa and a gold title at the end.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Trailer · Edit & post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Asrar (أسرار): trailer | ARMS Media Solutions",
+    "description": "Trailer for Asrar: a trailer with night scenes, a villa and a gold title at the end. Film by ARMS Media Solutions, trailer · edit and post-production."
+  }
+}

@@ -41,7 +41,10 @@ window.addEventListener('load',function(){var v=d.getElementById('hvid');if(!v)r
 var f=d.getElementById('lbf'),t=d.getElementById('lbt'),o=d.getElementById('lbo')||{},opener=null;
 function drive(id,title){var ifr=d.createElement('iframe');ifr.src='https://drive.google.com/file/d/'+id+'/preview';ifr.setAttribute('allow','autoplay;fullscreen');ifr.referrerPolicy='strict-origin-when-cross-origin';ifr.title=title+', film player';
  ifr.style.opacity='0';ifr.addEventListener('load',function(){ifr.style.opacity='1';lb.removeAttribute('aria-busy');[].slice.call(f.querySelectorAll('.lbstill,.lbwait')).forEach(function(x){x.remove()})});f.appendChild(ifr)}
-function openv(b){var id=b.dataset.v,r=parseFloat(b.dataset.r),title=b.dataset.t;opener=b;var n0=d.querySelector('.lbnote');if(n0&&!b.dataset.f)n0.textContent='This film plays from Google Drive. Press play inside the player. Google may set cookies.';
+function openv(b){var id=b.dataset.v,r=parseFloat(b.dataset.r),title=b.dataset.t;opener=b;
+ /* films added from the panel as a YouTube, Vimeo or Drive link */
+ if(b.dataset.e){f.className='lbframe'+(r<1?' tall':'');f.innerHTML='';var fr=d.createElement('iframe');fr.src=b.dataset.e;fr.setAttribute('allow','autoplay;fullscreen;picture-in-picture;encrypted-media');fr.setAttribute('allowfullscreen','');fr.referrerPolicy='strict-origin-when-cross-origin';fr.title=title+', film player';f.appendChild(fr);t.textContent=title;lb.showModal();try{history.pushState({v:1},'')}catch(e){}return}
+ var n0=d.querySelector('.lbnote');if(n0&&!b.dataset.f)n0.textContent='This film plays from Google Drive. Press play inside the player. Google may set cookies.';
  if(b.dataset.f){f.className='lbframe'+(r<1?' tall':'');f.innerHTML='';var vd=d.createElement('video');vd.controls=true;vd.autoplay=true;vd.playsInline=true;vd.setAttribute('playsinline','');vd.preload='auto';vd.setAttribute('aria-label',title+', film');
   var im2=(b.closest('article,.featbox,.vtile')||b.parentElement).querySelector('img:not(.bgf)');if(im2)vd.poster=im2.currentSrc||im2.src;lb.setAttribute('aria-busy','true');vd.addEventListener('loadeddata',function(){lb.removeAttribute('aria-busy')});
   var base=(d.querySelector('link[rel=stylesheet]').href||'').split('assets/')[0];vd.src=base+b.dataset.f;

@@ -1,0 +1,41 @@
+{
+  "name": "Fasl Art Space",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 60,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Fasl Art Space",
+  "description": "Vertical clips of a man in a grey shirt speaking to camera with Arabic captions, and children in an art class.",
+  "tagline": "Content for Fasl Art Space",
+  "story": "Vertical clips of a man in a grey shirt speaking to camera with Arabic captions, and children in an art class.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Fasl Art Space: social content | ARMS Media Solutions",
+    "description": "Content for Fasl Art Space: vertical clips of a man in a grey shirt speaking to camera with Arabic captions, and children in an art class."
+  }
+}

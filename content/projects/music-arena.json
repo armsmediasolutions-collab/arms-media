@@ -1,0 +1,41 @@
+{
+  "name": "Music Arena",
+  "name_ar": "",
+  "visible": true,
+  "section": "events",
+  "position": 10,
+  "kind": "Concert graphics",
+  "line": "Event · Concert graphics",
+  "categories": [
+    "social"
+  ],
+  "client": "Music Arena",
+  "description": "Graphics with a ticket call to action and the event date.",
+  "tagline": "Concert graphics for Music Arena",
+  "story": "Graphics with a ticket call to action and the event date.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Event"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Events"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Music Arena: concert graphics | ARMS Media Solutions",
+    "description": "Concert graphics for Music Arena: graphics with a ticket call to action and the event date. Film by ARMS Media Solutions, post-production."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "El Safha El Oula",
+  "name_ar": "الصفحة الأولى",
+  "visible": true,
+  "section": "channels",
+  "position": 10,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "El Safha El Oula",
+  "description": "A cafe scene where people sit at tables and a man reads the newspaper of the same name.",
+  "tagline": "A promo for El Safha El Oula",
+  "story": "A cafe scene where people sit at tables and a man reads the newspaper of the same name.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "El Safha El Oula: TV channel design | ARMS Media Solutions",
+    "description": "A promo for El Safha El Oula: a cafe scene where people sit at tables and a man reads the newspaper of the same name. Film by ARMS Media Solutions."
+  }
+}

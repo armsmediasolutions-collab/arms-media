@@ -1,0 +1,41 @@
+{
+  "name": "Al Ather Factory",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 50,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Al Ather Factory",
+  "description": "Clothes rails and fabric in a clean white space, ending on the Al Ather logo.",
+  "tagline": "Social content for Al Ather Factory",
+  "story": "Clothes rails and fabric in a clean white space, ending on the Al Ather logo.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Al Ather Factory: social content | ARMS Media Solutions",
+    "description": "Social content for Al Ather Factory: clothes rails and fabric in a clean white space, ending on the Al Ather logo. Film by ARMS Media Solutions."
+  }
+}

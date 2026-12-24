@@ -1,0 +1,42 @@
+{
+  "name": "Katameya Garden Club",
+  "name_ar": "",
+  "visible": true,
+  "section": "real-estate",
+  "position": 20,
+  "kind": "Commercial",
+  "line": "Club · Commercial",
+  "categories": [
+    "commercials",
+    "realestate"
+  ],
+  "client": "Katameya Garden Club",
+  "description": "Families at the pool, a tennis court, a gym and a restaurant at the club.",
+  "tagline": "A commercial for Katameya Garden Club",
+  "story": "Families at the pool, a tennis court, a gym and a restaurant at the club.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Real estate film production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Katameya Garden Club: commercial | ARMS Media Solutions",
+    "description": "A commercial for Katameya Garden Club: families at the pool, a tennis court, a gym and a restaurant at the club. Film by ARMS Media Solutions."
+  }
+}

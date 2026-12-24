@@ -2,13 +2,13 @@
 
 The website of ARMS Media Solutions, a film and video production house in Sheikh Zayed, Giza.
 
-- **Live preview:** https://wai-solutions.github.io/arms-media/
-- **Download the code (zip):** https://github.com/wai-solutions/arms-media/archive/refs/heads/main.zip
-- **Clone it:** `git clone https://github.com/wai-solutions/arms-media.git`
+- **Live site:** https://armsmediasolutions.com/
+- **Download the code (zip):** https://github.com/armsmediasolutions-collab/arms-media/archive/refs/heads/main.zip
+- **Clone it:** `git clone https://github.com/armsmediasolutions-collab/arms-media.git`
 
 ## What it is
 
-A plain static website: HTML, CSS and JavaScript files, with no build step, no framework, no database and no server code. Every page is a folder with an `index.html`, for example `about/index.html` for `/about/`. All links are relative, so the site works at a domain root (`https://armsmediasolutions.com/`) or inside a sub-folder (`/arms-media/`).
+A static website: HTML, CSS and JavaScript files, with a small build step for the editable content. No framework, no database and no server code. Every page is a folder with an `index.html`, for example `about/index.html` for `/about/`. All links are relative, so the site works at a domain root (`https://armsmediasolutions.com/`) or inside a sub-folder (`/arms-media/`).
 
 | Folder or file | What it holds |
 |---|---|
@@ -24,24 +24,35 @@ A plain static website: HTML, CSS and JavaScript files, with no build step, no f
 | `assets/cv/`, `assets/cl/`, `assets/t/`, `assets/og/` | Project covers, client logos, thumbnails, share images |
 | `404.html` | Not-found page |
 
-## Run it on your computer
+## The editing panel
 
-Any static file server works, for example:
+The team edits the site at https://app.pagescms.org. `.pages.yml` describes the forms. Every save is a commit, and Cloudflare publishes it.
+
+| Folder | What it holds |
+|---|---|
+| `content/projects/` | One file per project |
+| `content/home.json`, `clients.json`, `contact.json`, `faq.json`, `work.json` | Homepage, client logos, phone numbers, questions, Work page sections |
+| `content/pages/` | Intro, text blocks, questions and Google text of the other pages |
+| `uploads/` | Pictures, logos and films added from the panel |
+| `build/` | Combines the HTML pages with this content |
+
+The HTML pages stay the source of the design. The build changes a page only where the content differs from it, so unedited content comes out exactly as it is in the HTML. New projects get their page, cards and picture sizes from the build.
+
+- A project that is hidden, or has no file in `content/projects/`, is left out of the whole site.
+- A new project without a cover picture stays off the site. The build log says why.
+- DRP9 has its own page design. Its extra films and closing sections are edited in `work/drp9/index.html`.
+
+## Build and run
 
 ```
-cd arms-media
-python3 -m http.server 8000
+npm install
+npm run build
+cd dist && python3 -m http.server 8000
 ```
-
-Then open http://localhost:8000/. Opening the files directly with `file://` will not play the films, so use a server.
 
 ## Deploy
 
-Upload the whole folder as it is to any static host. Nothing has to be built or installed.
-
-- **GitHub Pages (current preview):** Settings → Pages → Deploy from a branch → `main` / root. Each push to `main` publishes in about 2 minutes.
-- **Netlify, Vercel or Cloudflare Pages:** connect this repository, leave the build command empty and set the publish directory to `/` (the repository root).
-- **cPanel or any shared hosting:** upload the contents of the repository into `public_html` (or the domain's web root) with File Manager or FTP. Do not upload the `.git` folder.
+Cloudflare Pages, connected to this repository: build command `npm run build`, output directory `dist`, production branch `main`. Files over 25 MB make a deployment fail.
 
 ### Production domain
 

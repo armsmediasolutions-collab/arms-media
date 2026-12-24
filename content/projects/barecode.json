@@ -1,0 +1,41 @@
+{
+  "name": "Barecode",
+  "name_ar": "",
+  "visible": true,
+  "section": "film",
+  "position": 40,
+  "kind": "Film",
+  "line": "Film and TV",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Barecode",
+  "description": "Night scenes in dim interiors and on a rooftop, ending on the Barecode title.",
+  "tagline": "Barecode, a film",
+  "story": "Night scenes in dim interiors and on a rooftop, ending on the Barecode title.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Barecode: film | ARMS Media Solutions",
+    "description": "Barecode, a film: night scenes in dim interiors and on a rooftop, ending on the Barecode title. Film by ARMS Media Solutions, post-production."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Hadouta",
+  "name_ar": "حدوته",
+  "visible": true,
+  "section": "film",
+  "position": 80,
+  "kind": "Film and TV",
+  "line": "Film and TV",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Hadouta",
+  "description": "Stills from the project. Ask us for the film.",
+  "tagline": "",
+  "story": "Stills from Hadouta, a film in Arabic.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Hadouta (حدوته): film and TV work | ARMS Media Solutions",
+    "description": "Stills from the Hadouta film and TV work. Production and Post-production. Ask ARMS Media Solutions for the film."
+  }
+}

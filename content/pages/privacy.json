@@ -1,0 +1,11 @@
+{
+  "name": "privacy",
+  "page": "privacy/index.html",
+  "lead": "",
+  "blocks": [],
+  "questions": [],
+  "seo": {
+    "title": "Privacy | ARMS Media Solutions",
+    "description": "What the ARMS Media Solutions website collects: nothing itself. Films play from our own server, and Google only if you open the Drive fallback."
+  }
+}

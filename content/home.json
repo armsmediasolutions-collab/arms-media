@@ -1,0 +1,31 @@
+{
+  "intro": "A creative film and production company working across commercials, real estate, television and AI-powered filmmaking.",
+  "projects": [
+    "nile-view",
+    "cib",
+    "pud",
+    "e-finance",
+    "mks",
+    "amazon",
+    "drp9",
+    "jeep-market",
+    "barecode",
+    "yatfkron",
+    "share",
+    "el-wagh-el-akhar",
+    "khat-ahmar",
+    "htv",
+    "aubaine",
+    "katameya-garden-club",
+    "renzo"
+  ],
+  "numbers": {
+    "brands": 40,
+    "films": 800,
+    "years": 20,
+    "features": 5
+  },
+  "real_estate_text": "We create cinematic launch films, development showcases and sales visuals that translate architectural vision into a compelling experience for prospective buyers.",
+  "ai_text": "AI is part of a professionally directed creative process, from concept and scripting to final production. A person leads every film.",
+  "contact_text": "Tell us what you’re launching, who it’s for and when it needs to be ready. We’ll come back with an idea and a plan."
+}

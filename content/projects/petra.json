@@ -1,0 +1,41 @@
+{
+  "name": "Petra",
+  "name_ar": "",
+  "visible": true,
+  "section": "film",
+  "position": 50,
+  "kind": "Film and TV",
+  "line": "Film and TV",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Petra",
+  "description": "Scenes in the rose-red rock of Petra, a camp and people walking through the site.",
+  "tagline": "A film shot in Petra",
+  "story": "Scenes in the rose-red rock of Petra, a camp and people walking through the site.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Film and TV"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, post-production"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Petra: film and TV work | ARMS Media Solutions",
+    "description": "A film shot in Petra: scenes in the rose-red rock of Petra, a camp and people walking through the site. Film by ARMS Media Solutions, post-production."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Khat Ahmar",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 30,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "Khat Ahmar",
+  "description": "A talk show studio in red light, with a presenter and two guests.",
+  "tagline": "",
+  "story": "A talk show studio in red light, with a presenter and two guests.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Khat Ahmar: TV channel design | ARMS Media Solutions",
+    "description": "Khat Ahmar: a talk show studio in red light, with a presenter and two guests. Film by ARMS Media Solutions, production and post-production."
+  }
+}

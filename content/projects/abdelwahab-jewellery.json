@@ -1,0 +1,41 @@
+{
+  "name": "Abdelwahab Jewellery",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 10,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "Abdelwahab Jewellery",
+  "description": "Short films of a woman in a car and a jewellery reveal, ending on the brand card.",
+  "tagline": "Social films for Abdelwahab Jewellery",
+  "story": "Short films of a woman in a car and a jewellery reveal, ending on the brand card.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Abdelwahab Jewellery: social content | ARMS Media Solutions",
+    "description": "Social films for Abdelwahab Jewellery: short films of a woman in a car and a jewellery reveal, ending on the brand card. Film by ARMS Media Solutions."
+  }
+}

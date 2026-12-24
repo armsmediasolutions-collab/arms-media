@@ -1,0 +1,33 @@
+{
+  "name": "Motion graphics and infographics",
+  "page": "motion-graphics-and-infographics/index.html",
+  "lead": "We turn complicated information into animated explainers, and we animate logos and identities.",
+  "blocks": [
+    {
+      "heading": "What we make",
+      "text": "Animated infographics, as for E-Finance, Jumltk, MST and Jeep Market. Logo animation and idents. Explainer videos that show a process in a few clear steps."
+    },
+    {
+      "heading": "How we keep it clear",
+      "text": "We cut the content down to what the viewer needs to know next, put it in the order the viewer needs, and animate only what helps."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Do you animate existing logos?",
+      "answer": "Yes. We animate logos and identities, and can supply them as video files and for social media."
+    },
+    {
+      "question": "Can you work from our text?",
+      "answer": "Yes. Send the content and we will shape the script and storyboard."
+    },
+    {
+      "question": "How long is an infographic?",
+      "answer": "Most of ours run between one and two and a half minutes. We can cut shorter versions for social media."
+    }
+  ],
+  "seo": {
+    "title": "Motion graphics and animated infographics | ARMS Media Solutions",
+    "description": "ARMS makes motion graphics, logo animation and animated infographics in Egypt for brands such as E-Finance, Jumltk, MST and Jeep Market."
+  }
+}

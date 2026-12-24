@@ -1,0 +1,41 @@
+{
+  "name": "Royal",
+  "name_ar": "",
+  "visible": true,
+  "section": "commercials",
+  "position": 40,
+  "kind": "Commercial",
+  "line": "Commercial",
+  "categories": [
+    "commercials"
+  ],
+  "client": "Royal",
+  "description": "Oranges followed from the grove through the packing line to a world map.",
+  "tagline": "A commercial for Royal",
+  "story": "Oranges followed from the grove through the packing line to a world map.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Commercial"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Commercials"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Royal: commercial | ARMS Media Solutions",
+    "description": "A commercial for Royal: oranges followed from the grove through the packing line to a world map. Film by ARMS Media Solutions."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "About",
+  "page": "about/index.html",
+  "lead": "Message us on WhatsApp or call. We will tell you whether we can help.",
+  "blocks": [
+    {
+      "heading": "Ideas and film from one team.",
+      "text": "ARMS is a production house. Creative development, design, film and AI video sit with one team, so the idea we pitch is the one that ends up on screen.\n\nARMS is a production house in Egypt. Mohamed Nabil Saber started the company in 2020 after more than twenty years in film, TV and advertising. He wanted ideas and production under one roof."
+    }
+  ],
+  "questions": [],
+  "seo": {
+    "title": "About the film director behind ARMS | ARMS Media Solutions",
+    "description": "ARMS is a production house in Sheikh Zayed, Giza, founded in 2020 by film director Mohamed Nabil Saber. Ideas and film from one team."
+  }
+}

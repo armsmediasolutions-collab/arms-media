@@ -1,0 +1,41 @@
+{
+  "name": "Honest TV (HTV)",
+  "name_ar": "",
+  "visible": true,
+  "section": "channels",
+  "position": 60,
+  "kind": "TV channel",
+  "line": "TV channel",
+  "categories": [
+    "tvfilm"
+  ],
+  "client": "HTV",
+  "description": "A short ident: folded paper shapes in violet and white that form the HTV and Honest logos.",
+  "tagline": "An ident for Honest TV",
+  "story": "A short ident: folded paper shapes in violet and white that form the HTV and Honest logos.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "TV channel"
+    },
+    {
+      "label": "Services delivered",
+      "value": "TV productions, motion graphics"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Motion Graphics"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "Honest TV (HTV): TV channel design | ARMS Media Solutions",
+    "description": "An ident for Honest TV: a short ident: folded paper shapes in violet and white that form the HTV and Honest logos. Film by ARMS Media Solutions."
+  }
+}

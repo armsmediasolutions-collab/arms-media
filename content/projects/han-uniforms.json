@@ -1,0 +1,41 @@
+{
+  "name": "HAN Uniforms",
+  "name_ar": "",
+  "visible": true,
+  "section": "social",
+  "position": 20,
+  "kind": "Social content",
+  "line": "Social content",
+  "categories": [
+    "social"
+  ],
+  "client": "HAN Uniforms",
+  "description": "Sewing floor and fabric footage, ending on the HAN logo.",
+  "tagline": "Social content for HAN Uniforms",
+  "story": "Sewing floor and fabric footage, ending on the HAN logo.",
+  "facts": [
+    {
+      "label": "Project type",
+      "value": "Social content"
+    },
+    {
+      "label": "Services delivered",
+      "value": "Social media content"
+    },
+    {
+      "label": "ARMS role",
+      "value": "Production & Post-production"
+    }
+  ],
+  "service_pages": [],
+  "industry": "",
+  "cover": "",
+  "film_file": "",
+  "film_link": "",
+  "stills": [],
+  "more_films": [],
+  "seo": {
+    "title": "HAN Uniforms: social content | ARMS Media Solutions",
+    "description": "Social content for HAN Uniforms: sewing floor and fabric footage, ending on the HAN logo. Film by ARMS Media Solutions, production and post-production."
+  }
+}
