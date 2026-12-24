@@ -8,7 +8,7 @@ The website of ARMS Media Solutions, a film and video production house in Sheikh
 
 ## What it is
 
-A plain static website: HTML, CSS and JavaScript files, with no build step, no framework, no database and no server code. Every page is a folder with an `index.html`, for example `about/index.html` for `/about/`. All links are relative, so the site works at a domain root (`https://www.armsegy.com/`) or inside a sub-folder (`/arms-media/`).
+A plain static website: HTML, CSS and JavaScript files, with no build step, no framework, no database and no server code. Every page is a folder with an `index.html`, for example `about/index.html` for `/about/`. All links are relative, so the site works at a domain root (`https://armsmediasolutions.com/`) or inside a sub-folder (`/arms-media/`).
 
 | Folder or file | What it holds |
 |---|---|
@@ -43,20 +43,14 @@ Upload the whole folder as it is to any static host. Nothing has to be built or 
 - **Netlify, Vercel or Cloudflare Pages:** connect this repository, leave the build command empty and set the publish directory to `/` (the repository root).
 - **cPanel or any shared hosting:** upload the contents of the repository into `public_html` (or the domain's web root) with File Manager or FTP. Do not upload the `.git` folder.
 
-### Before going live on the real domain (armsegy.com)
+### Production domain
 
-This copy is a **review build** and is deliberately hidden from search engines. When it moves to the real domain:
+This is the **launch build** for https://armsmediasolutions.com/
 
-1. **Allow indexing.** In every HTML file, remove `<meta name="robots" content="noindex,nofollow,noarchive">`. Replace `robots.txt` with:
-   ```
-   User-agent: *
-   Allow: /
-   Sitemap: https://www.armsegy.com/sitemap.xml
-   ```
-   and add a `sitemap.xml` listing the pages.
-2. **Domain.** Canonical links and structured data already point to `https://www.armsegy.com/`. If the final domain is different, search and replace `https://www.armsegy.com/` across the HTML files.
-3. **Share images.** `og:image` tags point to `https://wai-solutions.github.io/arms-media/...`. Replace `https://wai-solutions.github.io/arms-media/` with the final domain.
-4. **HTTPS** must be on (the films and fonts load over HTTPS).
+- Indexing is allowed (`robots.txt`, `sitemap.xml`). Only `404.html` stays `noindex`.
+- Every page has a canonical link, `og:url` and share image on the production domain.
+- On GitHub Pages, set the custom domain under Settings > Pages only when DNS is ready, then turn on Enforce HTTPS.
+- Redirect `www` to the bare domain, on HTTPS.
 
 ### Caching
 
